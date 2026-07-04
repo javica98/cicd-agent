@@ -1,0 +1,14 @@
+# Anthropic SDK (MCP client support requires >= 0.49)
+anthropic>=0.49.0
+
+# Load .env in development
+python-dotenv>=1.0.0
+
+# Webhook server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# NOTE: MCP servers (GitHub, Slack) run via npx — requires Node.js >= 18
+# They are downloaded automatically on first use:
+#   @modelcontextprotocol/server-github
+#   @modelcontextprotocol/server-slack
